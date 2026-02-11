@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "918499997175",
+    "project_id": "chatee-a1af9",
+    "storage_bucket": "chatee-a1af9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:918499997175:android:5588bbd1838d0671fdaaf2",
+        "android_client_info": {
+          "package_name": "com.example.heyo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCh5n8_kMC72QO7V7rxLjAVOnPRzQc3XE8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
